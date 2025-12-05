@@ -1,0 +1,10 @@
+vendor/
+node_modules/
+.git/
+.gitignore
+*.log
+logs/
+upload/
+brulestikets/
+comandas/
+ajaxcall/tikets/

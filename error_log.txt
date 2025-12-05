@@ -1,0 +1,141 @@
+[22-Nov-2025 06:17:30 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:17:30 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[22-Nov-2025 06:17:36 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:17:36 Europe/Berlin] LoginAttempts: admin@gmail.com - Intento #1
+[22-Nov-2025 06:17:43 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:17:43 Europe/Berlin] LoginAttempts: Intentos limpiados para admin@gmail.com
+[22-Nov-2025 06:17:43 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:18:21 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:18:40 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:18:41 Europe/Berlin] LoginAttempts: Intentos limpiados para sebas@gmail.com
+[22-Nov-2025 06:18:41 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:19:19 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:19:19 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[22-Nov-2025 06:19:28 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:19:28 Europe/Berlin] LoginAttempts: Intentos limpiados para sebas@gmail.com
+[22-Nov-2025 06:19:28 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:19:52 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:19:58 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:20:00 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:20:00 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:20:01 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:20:01 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:40:16 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[22-Nov-2025 06:40:20 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:40:20 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[22-Nov-2025 06:40:29 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[22-Nov-2025 06:40:29 Europe/Berlin] LoginAttempts: Intentos limpiados para sebas@gmail.com
+[22-Nov-2025 06:40:29 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[02-Dec-2025 21:34:59 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:35:01 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 14:35:03 America/Mexico_City] SessionManager::createSession Error: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:35:03 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[02-Dec-2025 21:36:08 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:36:10 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 21:36:12 Europe/Berlin] SessionManager::destroySession Error: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:36:12 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[02-Dec-2025 21:36:33 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:36:35 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 21:36:35 Europe/Berlin] LoginAttempts: Redis no disponible
+[02-Dec-2025 21:36:52 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:36:54 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 14:36:57 America/Mexico_City] SessionManager::createSession Error: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:36:57 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[02-Dec-2025 21:38:07 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[02-Dec-2025 21:38:39 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:38:41 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 21:38:44 Europe/Berlin] SessionManager::destroySession Error: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:38:44 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[02-Dec-2025 21:38:58 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:39:00 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 21:39:00 Europe/Berlin] LoginAttempts: Redis no disponible
+[02-Dec-2025 21:39:11 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:39:13 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 14:39:16 America/Mexico_City] SessionManager::createSession Error: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 21:39:16 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[02-Dec-2025 22:35:02 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[02-Dec-2025 22:35:04 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 22:35:04 Europe/Berlin] LoginAttempts: Redis no disponible
+[03-Dec-2025 00:53:23 Europe/Berlin] Redis Connection Error: No se pudo conectar a localhost:6380 - Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[03-Dec-2025 00:53:25 Europe/Berlin] Redis Socket Test Failed: [10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder
+[02-Dec-2025 17:53:27 America/Mexico_City] SessionManager::createSession Error: Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder [tcp://localhost:6380]
+[03-Dec-2025 00:53:28 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[03-Dec-2025 00:54:48 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 00:54:48 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[03-Dec-2025 00:54:59 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 00:54:59 Europe/Berlin] LoginAttempts: Intentos limpiados para admin@gmail.com
+[03-Dec-2025 00:54:59 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[03-Dec-2025 00:57:59 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 00:57:59 Europe/Berlin] LoginAttempts: Intentos limpiados para sebas@gmail.com
+[03-Dec-2025 00:57:59 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[03-Dec-2025 00:58:17 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 00:58:17 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[03-Dec-2025 00:59:11 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 00:59:11 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #1
+[03-Dec-2025 00:59:17 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 00:59:17 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #2
+[03-Dec-2025 00:59:24 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 00:59:24 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #3
+[03-Dec-2025 00:59:30 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 00:59:30 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #4
+[03-Dec-2025 01:00:50 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 01:00:50 Europe/Berlin] LoginAttempts: Intentos limpiados para sebas@gmail.com
+[03-Dec-2025 01:00:51 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[03-Dec-2025 01:00:54 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 01:00:54 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[03-Dec-2025 01:01:08 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 01:01:09 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #1
+[03-Dec-2025 01:01:17 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 01:01:18 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #2
+[03-Dec-2025 01:01:24 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 01:01:24 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #3
+[03-Dec-2025 01:01:31 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 01:01:31 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #4
+[03-Dec-2025 01:01:49 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 01:01:49 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #5
+[03-Dec-2025 01:01:49 Europe/Berlin] LoginAttempts: sebas@gmail.com - BLOQUEO TEMPORAL (15 min)
+[03-Dec-2025 04:32:57 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 04:32:57 Europe/Berlin] LoginAttempts: Intentos limpiados para sebas@gmail.com
+[03-Dec-2025 04:32:57 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[03-Dec-2025 04:33:03 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 04:33:03 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[03-Dec-2025 04:33:08 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 04:33:08 Europe/Berlin] LoginAttempts: Intentos limpiados para admin@gmail.com
+[03-Dec-2025 04:33:08 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[03-Dec-2025 05:45:16 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:45:16 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[03-Dec-2025 05:45:22 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:45:22 Europe/Berlin] LoginAttempts: Intentos limpiados para admin@gmail.com
+[03-Dec-2025 05:45:22 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[03-Dec-2025 05:45:44 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:45:45 Europe/Berlin] LoginAttempts: Intentos limpiados para sebas@gmail.com
+[03-Dec-2025 05:45:45 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
+[03-Dec-2025 05:49:43 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:49:43 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[03-Dec-2025 05:49:49 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:49:50 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #1
+[03-Dec-2025 05:49:58 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:49:58 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #2
+[03-Dec-2025 05:50:04 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:50:05 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #3
+[03-Dec-2025 05:50:10 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:50:11 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #4
+[03-Dec-2025 05:50:22 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 05:50:23 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #5
+[03-Dec-2025 05:50:23 Europe/Berlin] LoginAttempts: sebas@gmail.com - BLOQUEO TEMPORAL (15 min)
+[03-Dec-2025 06:12:40 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 06:12:41 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #6
+[03-Dec-2025 06:12:50 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 06:12:51 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #7
+[03-Dec-2025 06:12:56 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 06:12:57 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #8
+[03-Dec-2025 06:13:04 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 06:13:04 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #9
+[03-Dec-2025 06:13:10 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 06:13:10 Europe/Berlin] LoginAttempts: sebas@gmail.com - Intento #10
+[03-Dec-2025 06:13:10 Europe/Berlin] LoginAttempts: sebas@gmail.com - BLOQUEO PERMANENTE (MySQL ID: 1)
+[03-Dec-2025 07:14:04 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 07:14:04 Europe/Berlin] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\plantilla.php:1) in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\salir.php on line 57
+[03-Dec-2025 07:14:09 Europe/Berlin] Redis: Conexión exitosa a localhost:6380
+[03-Dec-2025 07:14:09 Europe/Berlin] LoginAttempts: Intentos limpiados para admin@gmail.com
+[03-Dec-2025 07:14:09 Europe/Berlin] PHP Warning:  Undefined variable $item in C:\xampp2\htdocs\proyectos\puntoDeVentaProgramacionSeguraServidor\public_html\admin\modulos\pedidoRapido.php on line 144
